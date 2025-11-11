@@ -176,6 +176,7 @@ python file_organizer.py organize ~/Downloads --dry-run
 ## Technologies Used
 
 - **Backend**: Python 3
+- **IDE**: Visual Studio Code
 - **Libraries**: Standard Library (os, shutil, hashlib, pathlib, argparse)
 - **Key Modules**: 
   - File system operations
