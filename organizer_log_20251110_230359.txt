@@ -1,0 +1,5 @@
+2025-11-10 23:03:59 - [DRY RUN] Starting organization of: .
+2025-11-10 23:03:59 - Would move: kevin_do-file_organizer.py -> Code/kevin_do-file_organizer.py
+2025-11-10 23:03:59 - Would move: organizer_log_20251110_225121.txt -> Documents/organizer_log_20251110_225121.txt
+2025-11-10 23:03:59 - Would move: organizer_log_20251110_230216.txt -> Documents/organizer_log_20251110_230216.txt
+2025-11-10 23:03:59 - Would move 3 files

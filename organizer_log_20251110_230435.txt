@@ -1,0 +1,8 @@
+2025-11-10 23:04:35 - Starting organization of: .
+2025-11-10 23:04:35 - Created folder: Code
+2025-11-10 23:04:35 - Moved: kevin_do-file_organizer.py -> Code/kevin_do-file_organizer.py
+2025-11-10 23:04:35 - Created folder: Documents
+2025-11-10 23:04:35 - Moved: organizer_log_20251110_225121.txt -> Documents/organizer_log_20251110_225121.txt
+2025-11-10 23:04:35 - Moved: organizer_log_20251110_230216.txt -> Documents/organizer_log_20251110_230216.txt
+2025-11-10 23:04:35 - Moved: organizer_log_20251110_230359.txt -> Documents/organizer_log_20251110_230359.txt
+2025-11-10 23:04:35 - Moved 4 files
